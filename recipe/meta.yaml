@@ -1,13 +1,13 @@
 {% set name = "cweqgen" %}
-{% set version = "0.5.0" %}
+{% set version = "0.5.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: c6360570e4f8238c52cc51912dfba54cf8c349217125f3b1004759f9be886c02
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 93d6347300179a832fdad16c171420636a624e12dafb548ec0d39b3b36ea21fb
 
 build:
   noarch: python
